@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sreenandh Karicheri | Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Sreenandh Karicheri — CMO & Co-founder at CodeCave, COO & Co-founder at MyWard, robotics enthusiast, developer, and innovator in IoT & smart technologies." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+
+  <script type="text/javascript">
+    window.tailwind = window.tailwind || {};
+    window.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandDark: '#0f172a',
+            brandAccent: '#38bdf8',
+            brandHighlight: '#c084fc',
+          },
+        },
+      },
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com/3.4.1"></script>
+</head>
+
+<body class="bg-slate-950 text-slate-100 font-sans">
+  <!-- Fixed Background for iOS storage/performance -->
+  <div id="global-bg"></div>
+
+  <header class="sticky top-0 z-40 border-b border-slate-900/60 bg-slate-950/90 backdrop-blur">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between py-5 px-6">
+      <a href="#home" class="text-lg font-semibold tracking-tight">Sreenandh Karicheri</a>
+      <div class="hidden md:flex items-center gap-8 text-sm uppercase tracking-[0.2em] text-slate-400">
+        <a href="#about" class="hover:text-brandAccent transition">About</a>
+        <a href="#skills" class="hover:text-brandAccent transition">Skills</a>
+        <a href="#projects" class="hover:text-brandAccent transition">Projects</a>
+        <a href="#work" class="work-link hover:text-brandAccent transition">Work</a>
+        <a href="#certificates" class="hover:text-brandAccent transition">Certificates</a>
+        <a href="#contact" class="hover:text-brandAccent transition">Contact</a>
+      </div>
+      <a href="#contact"
+        class="hidden md:inline-flex items-center gap-2 rounded-full border border-brandAccent/30 px-5 py-2 text-sm font-medium text-brandAccent hover:bg-brandAccent hover:text-slate-950 transition">
+        Let’s Connect
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <button id="mobile-menu" class="md:hidden text-2xl text-brandAccent cursor-pointer">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+    <div id="mobile-menu-panel"
+      class="md:hidden hidden border-t border-slate-900/60 bg-slate-950/95 px-6 py-4 space-y-4">
+      <a href="#about"
+        class="block text-sm uppercase tracking-[0.25em] text-slate-400 hover:text-brandAccent transition">About</a>
+      <a href="#skills"
+        class="block text-sm uppercase tracking-[0.25em] text-slate-400 hover:text-brandAccent transition">Skills</a>
+      <a href="#projects"
+        class="block text-sm uppercase tracking-[0.25em] text-slate-400 hover:text-brandAccent transition">Projects</a>
+      <a href="#work"
+        class="work-link block text-sm uppercase tracking-[0.25em] text-slate-400 hover:text-brandAccent transition">Work</a>
+      <a href="#certificates"
+        class="block text-sm uppercase tracking-[0.25em] text-slate-400 hover:text-brandAccent transition">Certificates</a>
+      <a href="#contact"
+        class="block text-sm uppercase tracking-[0.25em] text-slate-400 hover:text-brandAccent transition">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="relative overflow-hidden">
+      <!-- Gradient replaced by global-bg but keeping container structure for spacing -->
+      <div class="max-w-6xl mx-auto px-6 py-24 grid gap-16 md:grid-cols-[1.1fr_0.9fr] items-center">
+        <div data-animate="fade-up" class="space-y-8 relative z-10">
+          <div
+            class="inline-flex items-center gap-3 rounded-full border border-brandAccent/30 px-4 py-2 text-xs uppercase tracking-[0.4em] text-brandAccent/80">
+            Emerging Tech Leader
+            <span class="inline-flex h-2 w-2 rounded-full bg-brandAccent"></span>
+          </div>
+          <div class="space-y-4">
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+              Sreenandh Karicheri
+            </h1>
+            <p class="text-lg text-slate-300 leading-relaxed">
+              Entrepreneur, robotics innovator, and full-stack maker crafting human-centered automation and smart
+              technology solutions across IoT, embedded systems, and the web.
+            </p>
+          </div>
+          <ul class="grid sm:grid-cols-2 gap-4 text-sm text-slate-300">
+            <li class="flex items-center gap-3 rounded-2xl bg-slate-900/70 border border-slate-800 px-4 py-3">
+              <i class="fa-solid fa-rocket text-brandAccent"></i>
+              CMO & Co-founder at CodeCave
+            </li>
+            <li class="flex items-center gap-3 rounded-2xl bg-slate-900/70 border border-slate-800 px-4 py-3">
+              <i class="fa-solid fa-briefcase text-brandAccent"></i>
+              COO & Co-founder at MyWard
+            </li>
+            <li class="flex items-center gap-3 rounded-2xl bg-slate-900/70 border border-slate-800 px-4 py-3">
+              <i class="fa-solid fa-microchip text-brandAccent"></i>
+              Robotics & IoT Specialist
+            </li>
+            <li class="flex items-center gap-3 rounded-2xl bg-slate-900/70 border border-slate-800 px-4 py-3">
+              <i class="fa-solid fa-code text-brandAccent"></i>
+              MicroPython, C, C++, Django
+            </li>
+          </ul>
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#projects"
+              class="inline-flex items-center gap-3 rounded-full bg-brandAccent px-6 py-3 text-sm font-semibold text-slate-950 hover:bg-brandHighlight transition">
+              Explore Projects
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="#contact" class="text-sm font-medium text-brandAccent hover:text-brandHighlight transition">Let’s
+              collaborate →</a>
+          </div>
+        </div>
+        <aside data-animate="fade-left" class="relative z-10">
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-2xl">
+            <div class="flex flex-col items-center text-center gap-5">
+              <div class="relative" data-profile-badge>
+                <div
+                  class="profile-photo-wrapper h-36 w-36 md:h-40 md:w-40 rounded-full border border-brandAccent/30 bg-slate-950 overflow-hidden">
+                  <img data-profile-photo src="images/sreenand.jpg" alt="Portrait of Sreenandh Karicheri"
+                    class="profile-photo-img" />
+                  <div data-profile-placeholder
+                    class="hidden h-full w-full flex items-center justify-center text-[11px] uppercase tracking-[0.4em] text-brandAccent/70 bg-slate-950/90">
+                    Upload Photo
+                  </div>
+                </div>
+                <span
+                  class="absolute -bottom-4 left-1/2 -translate-x-1/2 rounded-full border border-slate-800 bg-slate-950 px-4 py-1 text-[11px] uppercase tracking-[0.35em] text-slate-400">
+                  Kerala, India
+                </span>
+              </div>
+              <div class="pt-6 space-y-6 text-sm text-slate-300">
+                <p class="leading-relaxed">
+                  “I build thoughtful automation and learning experiences that empower people to interact with
+                  technology confidently and safely.”
+                </p>
+                <div class="grid grid-cols-2 gap-4 text-left">
+                  <div class="space-y-1">
+                    <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Experience</p>
+                    <p class="text-lg font-semibold text-slate-100">50+ Deployments</p>
+                  </div>
+                  <div class="space-y-1">
+                    <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Focus</p>
+                    <p class="text-lg font-semibold text-slate-100">Robotics • IoT</p>
+                  </div>
+                  <div class="space-y-1">
+                    <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Mentorship</p>
+                    <p class="text-lg font-semibold text-slate-100">120+ Learners</p>
+                  </div>
+                  <div class="space-y-1">
+                    <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Availability</p>
+                    <p class="text-lg font-semibold text-slate-100">Open to collaborate</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="border-y border-slate-900/60 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-6 py-24 grid gap-16 md:grid-cols-[1.1fr_0.9fr] items-start">
+        <div class="space-y-8" data-animate="fade-right">
+          <div
+            class="inline-flex items-center gap-3 rounded-full border border-slate-800 px-4 py-2 text-xs uppercase tracking-[0.4em] text-slate-400">
+            About
+            <span class="h-2 w-2 rounded-full bg-brandAccent"></span>
+          </div>
+          <h2 class="text-3xl md:text-4xl font-bold leading-tight">
+            Building purposeful technology that blends robotics, software, and design.
+          </h2>
+          <p class="text-slate-300 leading-relaxed">
+            I am a 16-year-old entrepreneur with deep roots in electronics, coding, and automation. From robotics labs
+            to hackathons, I thrive on solving real-world challenges with strategic product thinking and hands-on
+            engineering.
+          </p>
+          <p class="text-slate-300 leading-relaxed">
+            At CodeCave and MyWard, I shape product experiences, brand vision, and go-to-market strategies while
+            mentoring teams to experiment, iterate, and ship fast. My current focus areas include assistive robotics,
+            safety systems, and intelligence-driven IoT deployments.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 text-sm">
+            <div class="rounded-2xl border border-slate-800 bg-slate-900/60 px-4 py-4 flex items-center gap-3"
+              data-animate="fade-up">
+              <i class="fa-solid fa-award text-brandAccent"></i>
+              <div>
+                <p class="font-semibold">Award-winning prototyper</p>
+                <p class="text-slate-400">Science fairs, hackathons, innovation summits</p>
+              </div>
+            </div>
+            <div class="rounded-2xl border border-slate-800 bg-slate-900/60 px-4 py-4 flex items-center gap-3"
+              data-animate="fade-up" style="--delay:120ms;">
+              <i class="fa-solid fa-users-gear text-brandAccent"></i>
+              <div>
+                <p class="font-semibold">Hands-on mentor</p>
+                <p class="text-slate-400">Training students in robotics & embedded systems</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-6" data-animate="fade-left" style="--delay:120ms;">
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-6">
+            <h3 class="text-xl font-semibold">Leadership Snapshot</h3>
+            <dl class="space-y-5 text-sm text-slate-300">
+              <div class="flex items-center justify-between">
+                <dt>CMO & Co-founder, CodeCave</dt>
+                <dd class="text-slate-100">2022 — Present</dd>
+              </div>
+              <div class="flex items-center justify-between">
+                <dt>COO & Co-founder, MyWard</dt>
+                <dd class="text-slate-100">2023 — Present</dd>
+              </div>
+              <div class="flex items-center justify-between">
+                <dt>CTO, KL Electronics</dt>
+                <dd class="text-slate-100">2021 — Present</dd>
+              </div>
+            </dl>
+            <div class="rounded-2xl border border-brandAccent/30 bg-slate-950 px-5 py-4 text-sm text-slate-300">
+              <p class="font-semibold text-brandAccent">Mission</p>
+              <p class="mt-1 leading-relaxed">
+                Innovate trustworthy technologies that enhance safety, efficiency, and accessibility for communities
+                across the globe.
+              </p>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-5">
+            <h3 class="text-xl font-semibold">Disciplines</h3>
+            <ul class="space-y-3 text-sm text-slate-300">
+              <li class="flex items-center gap-3">
+                <span class="h-2 w-2 rounded-full bg-brandAccent"></span>
+                Robotics architecture & mechatronics
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="h-2 w-2 rounded-full bg-brandAccent"></span>
+                Firmware, MicroPython & embedded programming
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="h-2 w-2 rounded-full bg-brandAccent"></span>
+                Django-backed web platforms & APIs
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="h-2 w-2 rounded-full bg-brandAccent"></span>
+                AWS cloud adoption for IoT pipelines
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="bg-slate-950">
+      <div class="max-w-6xl mx-auto px-6 py-24 space-y-12">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div class="space-y-3" data-animate="fade-right">
+            <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Capabilities</p>
+            <h2 class="text-3xl md:text-4xl font-bold">Strategic maker with full-stack technical depth.</h2>
+          </div>
+          <p class="max-w-xl text-sm text-slate-400" data-animate="fade-left" style="--delay:120ms;">
+            Blending leadership, firmware, web, and cloud expertise to ship resilient products faster—without
+            sacrificing clarity, documentation, or user experience.
+          </p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4" data-animate="fade-up">
+            <div class="flex items-center gap-3">
+              <span class="h-10 w-10 rounded-full bg-brandAccent/20 text-brandAccent flex items-center justify-center">
+                <i class="fa-solid fa-chess-knight"></i>
+              </span>
+              <h3 class="text-lg font-semibold">Leadership</h3>
+            </div>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li>Product storytelling and GTM</li>
+              <li>Team coaching & curriculum design</li>
+              <li>Community building & partnerships</li>
+            </ul>
+          </div>
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4" data-animate="fade-up"
+            style="--delay:100ms;">
+            <div class="flex items-center gap-3">
+              <span class="h-10 w-10 rounded-full bg-brandAccent/20 text-brandAccent flex items-center justify-center">
+                <i class="fa-solid fa-code"></i>
+              </span>
+              <h3 class="text-lg font-semibold">Software</h3>
+            </div>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li>Django, REST APIs, Tailwind UI</li>
+              <li>MicroPython, C, C++</li>
+              <li>Interactive web experiences</li>
+            </ul>
+          </div>
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4" data-animate="fade-up"
+            style="--delay:200ms;">
+            <div class="flex items-center gap-3">
+              <span class="h-10 w-10 rounded-full bg-brandAccent/20 text-brandAccent flex items-center justify-center">
+                <i class="fa-solid fa-robot"></i>
+              </span>
+              <h3 class="text-lg font-semibold">Robotics</h3>
+            </div>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li>Autonomous navigation & CV</li>
+              <li>Sensor fusion & control systems</li>
+              <li>Rapid prototyping & field testing</li>
+            </ul>
+          </div>
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4" data-animate="fade-up"
+            style="--delay:300ms;">
+            <div class="flex items-center gap-3">
+              <span class="h-10 w-10 rounded-full bg-brandAccent/20 text-brandAccent flex items-center justify-center">
+                <i class="fa-solid fa-cloud"></i>
+              </span>
+              <h3 class="text-lg font-semibold">Cloud & Ops</h3>
+            </div>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li>AWS IoT, data pipelines</li>
+              <li>DevOps automation & CI/CD</li>
+              <li>Security-first documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="border-y border-slate-900/60 bg-slate-950">
+      <div class="max-w-6xl mx-auto px-6 py-24 space-y-12">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div class="space-y-3" data-animate="fade-right">
+            <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Selected Projects</p>
+            <h2 class="text-3xl md:text-4xl font-bold">High-impact robotics and safety systems.</h2>
+          </div>
+          <p class="max-w-xl text-sm text-slate-400" data-animate="fade-left" style="--delay:120ms;">
+            Each build is engineered end-to-end—from research and prototyping to firmware, hardware integration, and
+            cloud-connected interfaces.
+          </p>
+        </div>
+        <div class="grid gap-6 grid-cols-1 md:grid-cols-2">
+          <article class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4 justify-end flex flex-col"
+            data-animate="fade-up">
+            <div class="h-36 md:h-40 rounded-2xl overflow-hidden mb-4">
+              <img src="images/pyro2.jpg" alt="PYROCAM ROVER — firefighting rover" class="w-full h-full object-cover">
+            </div>
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-semibold">PYROCAM ROVER</h3>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Fully autonomous firefighting rover capable of remote surveillance, heat detection, and unmanned
+              extinguishing in hazardous industrial environments.
+            </p>
+            <ul class="flex flex-wrap gap-2 text-xs text-slate-400">
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Thermal Vision</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Remote Ops</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Edge AI</li>
+            </ul>
+            <div class="pt-4">
+              <button class="project-view-button" data-project-index="0" aria-label="View PYROCAM ROVER">View →</button>
+            </div>
+          </article>
+          <article class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4 justify-end flex flex-col"
+            data-animate="fade-up" style="--delay:120ms;">
+            <div class="h-36 md:h-40 rounded-2xl overflow-hidden mb-4">
+              <img src="images/cutie-bot.jpg" alt="CUTIE BOT — smart agriculture assistant"
+                class="w-full h-full object-cover">
+            </div>
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-semibold">CUTIE BOT</h3>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Smart agriculture assistant delivering precision soil insights, adaptive irrigation, and autonomous
+              navigation for sustainable farming at scale.
+            </p>
+            <ul class="flex flex-wrap gap-2 text-xs text-slate-400">
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Sensor Fusion</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">IoT Analytics</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">ML Guidance</li>
+            </ul>
+            <div class="pt-4">
+              <button class="project-view-button" data-project-index="1" aria-label="View CUTIE BOT">View →</button>
+            </div>
+          </article>
+          <article class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4 justify-end flex flex-col"
+            data-animate="fade-up" style="--delay:180ms;">
+            <div class="h-36 md:h-40 rounded-2xl overflow-hidden mb-4">
+              <img src="images/ug3.jpg" alt="UNDERGUARD — landslide & search-and-rescue platform"
+                class="w-full h-full object-cover">
+            </div>
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-semibold">UNDERGUARD</h3>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Landslide and search-and-rescue platform inspired by mountainous terrain challenges—enabling real-time
+              monitoring and rapid deployment.
+            </p>
+            <ul class="flex flex-wrap gap-2 text-xs text-slate-400">
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Environmental Sensing</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Disaster Tech</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Rapid Response</li>
+            </ul>
+            <div class="pt-4">
+              <button class="project-view-button" data-project-index="2" aria-label="View UNDERGUARD">View →</button>
+            </div>
+          </article>
+          <article class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4 justify-end flex flex-col"
+            data-animate="fade-up" style="--delay:240ms;">
+            <div class="h-36 md:h-40 rounded-2xl overflow-hidden mb-4">
+              <img src="images/bcoar.jpg" alt="BCOAR — autonomous navigation system" class="w-full h-full object-cover">
+            </div>
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-semibold">BCOAR</h3>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Fully automatic navigation system advancing autonomous mobility with precision control, obstacle
+              avoidance, and adaptive feedback loops.
+            </p>
+            <ul class="flex flex-wrap gap-2 text-xs text-slate-400">
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Computer Vision</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Path Planning</li>
+              <li class="rounded-full bg-slate-950 px-3 py-1 border border-slate-800">Autonomous Control</li>
+            </ul>
+            <div class="pt-4">
+              <button class="project-view-button" data-project-index="3" aria-label="View BCOAR">View →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="bg-slate-950">
+      <div class="max-w-6xl mx-auto px-6 py-24">
+        <div class="flex flex-col md:flex-row gap-8 md:gap-16">
+          <div class="hidden md:flex flex-col items-center justify-start py-2 w-12 border-r border-slate-800">
+            <h2 class="text-xs font-bold tracking-[0.2em] text-slate-500 uppercase"
+              style="writing-mode: vertical-rl; transform: rotate(180deg);">
+              Experience
+            </h2>
+          </div>
+          <div class="md:hidden">
+            <p class="text-xs uppercase tracking-[0.4em] text-slate-500 mb-6">Experience</p>
+          </div>
+          <div class="flex-1 w-full grid gap-8 md:gap-0 md:divide-y md:divide-slate-800/50">
+            <div
+              class="group md:py-8 md:first:pt-0 md:last:pb-0 grid md:grid-cols-[1fr_2fr_1fr] items-center gap-2 md:gap-4"
+              data-animate="fade-up">
+              <h3 class="text-2xl font-bold text-slate-100 group-hover:text-brandAccent transition-colors">CMO</h3>
+              <p class="text-lg text-slate-300">CodeCave</p>
+              <p class="text-slate-500 text-sm md:text-right font-mono">2022 — Now</p>
+            </div>
+            <div
+              class="group md:py-8 md:first:pt-0 md:last:pb-0 grid md:grid-cols-[1fr_2fr_1fr] items-center gap-2 md:gap-4"
+              data-animate="fade-up" style="--delay:100ms;">
+              <h3 class="text-2xl font-bold text-slate-100 group-hover:text-brandAccent transition-colors">COO</h3>
+              <p class="text-lg text-slate-300">MyWard</p>
+              <p class="text-slate-500 text-sm md:text-right font-mono">2023 — Now</p>
+            </div>
+            <div
+              class="group md:py-8 md:first:pt-0 md:last:pb-0 grid md:grid-cols-[1fr_2fr_1fr] items-center gap-2 md:gap-4"
+              data-animate="fade-up" style="--delay:200ms;">
+              <h3 class="text-2xl font-bold text-slate-100 group-hover:text-brandAccent transition-colors">CTO</h3>
+              <p class="text-lg text-slate-300">KL Electronics</p>
+              <p class="text-slate-500 text-sm md:text-right font-mono">2021 — Now</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="bg-slate-950">
+      <div class="max-w-6xl mx-auto px-6 py-24 space-y-12">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div class="space-y-3" data-animate="fade-right">
+            <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Recognition</p>
+            <h2 class="text-3xl md:text-4xl font-bold">Trusted by educators, juries, and innovators.</h2>
+          </div>
+          <p class="max-w-xl text-sm text-slate-400" data-animate="fade-left" style="--delay:120ms;">
+            Highlights from science fairs, innovation summits, and mentoring programs that honor relentless
+            experimentation and community impact.
+          </p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 items-stretch">
+          <article
+            class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4 flex flex-col h-full items-center text-center"
+            data-animate="fade-up">
+            <div class="rounded-2xl overflow-hidden bg-slate-950/80 cert-thumb">
+              <img src="images/felkit.jpg" alt="National Innovation Challenge certificate"
+                class="w-full object-contain">
+            </div>
+            <h3 class="text-lg font-semibold">Electronics Components Deep Study</h3>
+            <p class="text-sm text-slate-400">Awarded for excellence in robotics-driven safety solutions with scalable
+              deployment pathways.</p>
+          </article>
+          <article
+            class="rounded-3xl border border-slate-800 bg-slate-900/60 p-6 space-y-4 flex flex-col h-full items-center text-center"
+            data-animate="fade-up" style="--delay:120ms;">
+            <div class="rounded-2xl overflow-hidden bg-slate-950/80 cert-thumb">
+              <img src="images/evolve.jpg" alt="Science Fair Grand Champion certificate" class="w-full object-contain">
+            </div>
+            <h3 class="text-lg font-semibold">Embedded Systems And Robotics</h3>
+            <p class="text-sm text-slate-400">Recognized for human-assistive robotics that elevate mobility and field
+              operations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="border-t border-slate-900/60 bg-slate-950">
+      <div class="max-w-5xl mx-auto px-6 py-24 grid gap-12 md:grid-cols-[0.8fr_1fr] items-start">
+        <div class="space-y-6" data-animate="fade-right">
+          <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Collaborate</p>
+          <h2 class="text-3xl md:text-4xl font-bold leading-tight">
+            Let’s design the next breakthrough robotics experience together.
+          </h2>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            I’m available for partnerships, product strategy, technical mentoring, and speaking engagements across
+            robotics, IoT, and entrepreneurial leadership.
+          </p>
+          <p class="contact-motivation mt-4 text-lg md:text-xl font-semibold text-slate-100 leading-relaxed">
+            Build with curiosity; ship with purpose. Small experiments lead to large impact — keep iterating — and all
+            are impressed.
+          </p>
+          <div class="contact-fixed-icons">
+            <a id="contact-email" href="mailto:sreenandkaricheri@gmail.com" aria-label="Email"
+              class="contact-icon-simple">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a id="contact-linkedin" href="https://www.linkedin.com/in/sreenad-karichery" target="_blank" rel="noopener"
+              aria-label="LinkedIn" class="contact-icon-simple">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a id="contact-github" href="https://github.com/sreenandkarichery" target="_blank" rel="noopener"
+              aria-label="GitHub" class="contact-icon-simple">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a id="contact-instagram" href="https://www.instagram.com/sreenand0_" target="_blank" rel="noopener"
+              aria-label="Instagram" class="contact-icon-simple">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+          <div class="flex flex-wrap items-center gap-4 pt-4">
+            <div class="flex flex-col items-start gap-3"></div>
+          </div>
+        </div>
+        <form id="contact-form"
+          class="contact-form rounded-3xl border border-slate-800 bg-slate-900/60 p-8 space-y-6 shadow-2xl"
+          data-animate="fade-left" style="--delay:120ms;">
+          <div class="space-y-2">
+            <label for="name" class="text-sm font-medium text-slate-100">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name"
+              class="form-input w-full rounded-xl border border-slate-700 bg-slate-950/90 px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brandAccent focus:border-brandAccent transition" />
+            <div class="error-message text-red-400 text-xs hidden" id="name-error">Name is required.</div>
+          </div>
+          <div class="space-y-2">
+            <label for="email" class="text-sm font-medium text-slate-100">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com"
+              class="form-input w-full rounded-xl border border-slate-700 bg-slate-950/90 px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brandAccent focus:border-brandAccent transition" />
+            <div class="error-message text-red-400 text-xs hidden" id="email-error">Please enter a valid email.</div>
+          </div>
+          <div class="space-y-2">
+            <label for="message" class="text-sm font-medium text-slate-100">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project"
+              class="form-input w-full rounded-xl border border-slate-700 bg-slate-950/90 px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brandAccent focus:border-brandAccent transition resize-none"></textarea>
+            <div class="error-message text-red-400 text-xs hidden" id="message-error">Message is required.</div>
+          </div>
+          <div id="form-feedback" class="text-center text-sm hidden">
+            <div id="success-message" class="text-green-400 hidden">Thanks for reaching out! I will get back to you
+              soon.</div>
+            <div id="error-message" class="text-red-400 hidden">There was an error sending your message. Please try
+              again.</div>
+          </div>
+          <button type="submit" id="submit-btn"
+            class="w-full rounded-full bg-brandAccent py-3 text-sm font-semibold text-slate-950 hover:bg-brandHighlight transition disabled:opacity-50 disabled:cursor-not-allowed">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 border-t border-slate-900/60 py-10">
+    <div
+      class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>© <span id="year"></span> Sreenandh Karicheri. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="#home" class="hover:text-brandAccent transition">Back to top</a>
+        <span class="hidden md:inline text-slate-700">|</span>
+        <p class="hidden md:block text-sm text-slate-400 ml-2">Building the future — one idea at a time.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox hidden" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close image">✕</button>
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Project modal -->
+  <div id="project-modal" class="project-modal hidden" aria-hidden="true" role="dialog" aria-label="Project viewer">
+    <div class="project-modal-inner">
+      <button id="project-close" class="project-modal-close" aria-label="Close project">✕</button>
+      <div class="project-modal-content">
+        <div class="project-modal-media">
+          <img id="project-modal-img" src="" alt="" />
+        </div>
+        <div class="project-modal-body">
+          <h3 id="project-modal-title"></h3>
+          <p id="project-modal-desc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
